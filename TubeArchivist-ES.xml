@@ -13,7 +13,7 @@
   <Category>Tools:Utilities MediaServer:Other</Category>
   <WebUI/>
   <TemplateURL>https://raw.githubusercontent.com/tubearchivist/unraid-templates/master/TubeArchivist-ES.xml</TemplateURL>
-  <Icon>https://i.imgur.com/ftggG6O.jpg</Icon>
+  <Icon>https://raw.githubusercontent.com/tubearchivist/unraid-templates/main/images/tubearchivist-es-icon.jpg</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
