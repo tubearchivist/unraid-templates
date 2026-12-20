@@ -13,7 +13,7 @@
   <Category>Backup: Downloaders: MediaApp:Video MediaServer:Video</Category>
   <WebUI>http://[IP]:[PORT:8000]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/tubearchivist/unraid-templates/master/TubeArchivist.xml</TemplateURL>
-  <Icon>https://i.imgur.com/6n4ljjQ.png</Icon>
+  <Icon>https://raw.githubusercontent.com/tubearchivist/unraid-templates/main/images/tubearchivist-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

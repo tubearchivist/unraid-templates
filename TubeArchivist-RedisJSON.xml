@@ -13,7 +13,7 @@
   <Category>MediaServer:Other</Category>
   <WebUI/>
   <TemplateURL>https://raw.githubusercontent.com/tubearchivist/unraid-templates/master/TubeArchivist-RedisJSON.xml</TemplateURL>
-  <Icon>https://i.imgur.com/dtGJa5y.jpeg</Icon>
+  <Icon>https://raw.githubusercontent.com/tubearchivist/unraid-templates/main/images/tubearchivist-redisjson-icon.jpg</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
